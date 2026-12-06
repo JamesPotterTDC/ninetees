@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-07T11:42:13+00:00",
+ "generatedAt": "2026-12-06T14:22:20+00:00",
  "shop": {
   "domain": "jamesinternaltesting.myshopify.com",
   "currency": "GBP",
@@ -4849,7 +4849,7 @@
      "price": 32.0,
      "compareAtPrice": null,
      "available": true,
-     "quantity": 125,
+     "quantity": 121,
      "options": {
       "Size": "XL"
      }
